@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ky">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel KG — Кыргызстанга саякат</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #071713;
+            color: white
+        }
+
+        header {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 2
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #e6bd70
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 14px
+        }
+
+        nav a:hover {
+            color: #e6bd70
+        }
+
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(90deg, rgba(0, 0, 0, .75), rgba(0, 0, 0, .15)), url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=90') center/cover;
+            display: flex;
+            align-items: center;
+            padding: 120px 10%
+        }
+
+        .content {
+            max-width: 700px
+        }
+
+        .tag {
+            color: #e6bd70;
+            letter-spacing: 5px;
+            margin-bottom: 20px
+        }
+
+        h1 {
+            font-size: clamp(42px, 7vw, 82px);
+            line-height: 1.1;
+            margin-bottom: 25px
+        }
+
+        p {
+            line-height: 1.8;
+            color: #ddd;
+            font-size: 17px
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 16px 35px;
+            background: #d6ad64;
+            color: #111;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: .3s
+        }
+
+        .btn:hover {
+            background: white;
+            transform: translateY(-4px)
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #04100d;
+            color: #aaa;
+            font-size: 13px
+        }
+
+        @media(max-width:700px) {
+            header {
+                position: relative;
+                background: #071713;
+                display: block;
+                text-align: center
+            }
+
+            nav {
+                margin-top: 20px
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+                font-size: 12px
+            }
+
+            .hero {
+                min-height: 85vh;
+                padding: 60px 7%
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">TRAVEL KG.</div>
+        <nav>
+            <a href="index.html">Башкы бет</a>
+            <a href="places.html">Кооз жерлер</a>
+            <a href="about.html">Биз жөнүндө</a>
+            <a href="reviews.html">Пикирлер</a>
+            <a href="contact.html">Байланыш</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="content">
+            <div class="tag">DISCOVER KYRGYZSTAN</div>
+            <h1>Кыргызстандын керемет дүйнөсүнө саякат</h1>
+            <p>Табияттын кооздугун сезиңиз. Асман тиреген тоолор, тунук көлдөр жана унутулгус көз ирмемдер сизди күтөт.
+            </p>
+            <a class="btn" href="places.html">САЯКАТТЫ БАШТОО →</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>Сайттын автору: Жаркынбаев Абдимар</p>
+        <p>Телефон: +996 500 55 41 75</p>
+        <p>© Travel KG. Бардык укуктар корголгон.</p>
+    </footer>
+</body>
+
+</html>

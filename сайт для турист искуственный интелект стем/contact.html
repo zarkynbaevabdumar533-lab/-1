@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Байланыш — Travel KG</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#081a15;color:white}
+header{padding:25px 7%;background:#06120f;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:24px;color:#e6bd70;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:10px;font-size:14px}
+nav a:hover{color:#e6bd70}
+main{max-width:1100px;margin:auto;padding:65px 25px}
+h1{text-align:center;color:#e6bd70;font-size:43px;margin-bottom:15px}
+.subtitle{text-align:center;color:#bbb;margin-bottom:40px}
+.layout{display:grid;grid-template-columns:1fr 1.3fr;gap:30px}
+.info,.formbox{background:#132b22;border:1px solid #294638;border-radius:14px;padding:30px}
+.info h2,.formbox h2{color:#e6bd70;margin-bottom:22px}
+.info p{color:#ddd;line-height:2;margin-bottom:15px}
+form{display:grid;gap:15px}
+input,select,textarea{width:100%;padding:14px;background:#091a14;border:1px solid #496451;border-radius:6px;color:white;font-size:15px}
+input:focus,select:focus,textarea:focus{outline:1px solid #e6bd70}
+textarea{min-height:120px;resize:vertical}
+button{padding:15px;background:#d6ad64;color:#111;border:0;border-radius:6px;font-weight:bold;font-size:15px;cursor:pointer;transition:.3s}
+button:hover{background:white;transform:translateY(-2px)}
+.note{color:#aaa;font-size:12px;line-height:1.6;margin-top:12px}
+footer{text-align:center;padding:25px;background:#04100d;color:#aaa}
+@media(max-width:750px){header{justify-content:center;gap:15px}nav{text-align:center}nav a{display:inline-block}.layout{grid-template-columns:1fr}main{padding:45px 17px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">TRAVEL KG.</div>
+<nav>
+<a href="index.html">Башкы бет</a>
+<a href="places.html">Кооз жерлер</a>
+<a href="about.html">Биз жөнүндө</a>
+<a href="reviews.html">Пикирлер</a>
+<a href="contact.html">Байланыш</a>
+</nav>
+</header>
+
+<main>
+<h1>Биз менен байланышыңыз</h1>
+<p class="subtitle">Кийинки саякатыңызды бүгүн пландаштырыңыз!</p>
+
+<div class="layout">
+<div class="info">
+<h2>Байланыш маалыматы</h2>
+<p><strong>Сайт:</strong> Travel KG — Кыргызстанга саякат</p>
+<p><strong>Автор:</strong> Жаркынбаев Абдимар</p>
+<p><strong>Телефон:</strong> +996 500 55 41 75</p>
+<p>Кыргызстандын кооз жерлери ото копю</p>
+</div>
+
+<div class="formbox">
+<h2>Саякатка заказ берүү</h2>
+<form id="bookingForm">
+<input type="text" name="name" placeholder="Атыңыз" required>
+<input type="tel" name="phone" placeholder="Телефон номериңиз" required>
+
+<select name="destination" required>
+<option value="">Саякат багытын тандаңыз</option>
+<option>Ысык-Көл</option>
+<option>Ала-Арча</option>
+<option>Сары-Челек</option>
+<option>Соң-Көл</option>
+<option>Жети-Өгүз</option>
+<option>Жомок капчыгайы</option>
+</select>
+
+<input type="date" name="date" required>
+<input type="number" name="persons" min="1" placeholder="Адамдардын саны" required>
+<textarea name="message" placeholder="Кошумча билдирүүңүз"></textarea>
+
+<button type="submit">ЗАКАЗ БЕРҮҮ →</button>
+</form>
+<p class="note">Эскертүү: Бул окуу долбоору үчүн жасалган демо форма. Маалымат серверге жөнөтүлбөйт.</p>
+</div>
+</div>
+</main>
+
+
+
+<script>
+document.getElementById("bookingForm").addEventListener("submit",function(event){
+event.preventDefault();
+alert("Рахмат! Заказыңыз демо түрүндө кабыл алынды. Биз менен байланышканыңыз үчүн ыраазычылык!");
+this.reset();
+});
+</script>
+</body>
+</html>
